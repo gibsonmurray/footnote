@@ -1,0 +1,27 @@
+[project]
+name = "footnote"
+version = "0.1.0"
+description = "AI-powered document Q&A with exact citations"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.12",
+    "rich>=13",
+    "pdfplumber>=0.11",
+    "python-docx>=1.1",
+    "striprtf>=0.0.26",
+    "anthropic>=0.40",
+    "tiktoken>=0.7",
+    "fastembed>=0.3",
+    "numpy>=1.26",
+    "chromadb>=0.4",
+]
+
+[project.scripts]
+footnote = "footnote.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["footnote"]
