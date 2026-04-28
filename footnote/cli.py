@@ -28,11 +28,12 @@ def _load_parsers() -> None:
     global PARSERS
     if PARSERS:
         return
-    from footnote.parsers import PdfParser, DocxParser, RtfParser, TextParser
+    from footnote.parsers import PdfParser, DocxParser, EpubParser, RtfParser, TextParser
     PARSERS = {
         ".pdf": PdfParser,
         ".docx": DocxParser,
         ".doc": DocxParser,
+        ".epub": EpubParser,
         ".rtf": RtfParser,
         ".txt": TextParser,
         ".md": TextParser,

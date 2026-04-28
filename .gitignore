@@ -57,6 +57,7 @@ local_cache/
 *.docx
 *.doc
 *.rtf
+*.epub
 
 # Secrets
 .env
